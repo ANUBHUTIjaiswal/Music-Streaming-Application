@@ -1,0 +1,51 @@
+.register{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+}
+.register h1{
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+.register .middle{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 0.5rem;
+}
+.register .middle h2{
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+.register .middle form{
+    width: 19rem;
+    display: flex;
+    flex-direction:column;
+    gap:1rem;
+}
+.register .middle form input{
+   padding: 0.8rem;
+   color:grey;
+   background-color: rgb(241, 240, 240);
+   border: none;
+   border-radius: 10px;
+}
+.register .middle form input:focus{
+    outline: none;
+    border: 1px solid black;
+}
+.register .middle input[type="submit"]{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    padding: 0.5rem ;
+    font-weight: 600;
+    font-size: medium;
+    border: none;
+    margin-top: 12px;
+}

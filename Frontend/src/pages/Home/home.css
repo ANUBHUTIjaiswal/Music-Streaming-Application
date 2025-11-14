@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.home-container {
+  max-width: 100%;
+  min-height: 100vh;
+  background: #ffffff;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  padding: 0;
+  position: relative;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 1.25rem;
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-icon {
+  display: flex;
+  align-items: center;
+}
+
+.header-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #111;
+  flex: 1;
+  text-align: center;
+}
+
+.search-button {
+  background: none;
+  border: none;
+  padding: 0.5rem;
+  margin: -0.5rem;
+  cursor: pointer;
+}
+
+.song-list {
+  padding: 1rem 1.25rem;
+  padding-bottom: 8rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.song-item {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem;
+  gap: 1rem;
+  background: #fff;
+  border-radius: 0.75rem;
+  transition: background-color 0.2s;
+  cursor: pointer;
+}
+
+.song-item:hover {
+  background: #f8f8f8;
+}
+
+.song-cover {
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 0.75rem;
+  object-fit: cover;
+  background: #f0f0f0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.song-info {
+  display: flex;
+  /* background-color: red; */
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.3rem;
+  flex: 1;
+}
+
+.song-title {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #111;
+}
+
+.song-artist {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.now-playing {
+  position: fixed;
+  bottom: 4rem;
+  left: 1rem;
+  right: 1rem;
+  background: #ffffff;
+  padding: 0.875rem;
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  box-shadow: 0 2px 24px rgba(0, 0, 0, 0.08);
+}
+
+.current-cover {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.75rem;
+  object-fit: cover;
+  background: #f0f0f0;
+}
+
+.current-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.current-title {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #111;
+}
+
+.current-artist {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.play-button {
+  background: none;
+  border: none;
+  padding: 0;
+  width: 2.75rem;
+  height: 2.75rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 4rem;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0 1.5rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.nav-button {
+  background: none;
+  border: none;
+  padding: 0.75rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: -0.75rem;
+}
+
+/* Smooth transitions */
+.nav-button, .play-button, .search-button, .song-item {
+  transition: all 0.2s ease;
+}
+
+.nav-button:hover, .play-button:hover, .search-button:hover {
+  opacity: 0.7;
+}
+
+.song-item:active {
+  opacity: 0.7;
+}

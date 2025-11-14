@@ -1,0 +1,66 @@
+.playing-bar {
+  position: fixed;
+  bottom: 60px;
+  left: 0;
+  right: 0;
+  background: #1a1a1a;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #333;
+}
+
+.song-info1 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.song-image {
+  width: 48px;
+  height: 48px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.song-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.song-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+  color: #fff;
+}
+
+.song-artist {
+  font-size: 12px;
+  color: #888;
+  margin: 0;
+}
+
+.player-controls {
+  display: flex;
+  align-items: center;
+}
+
+.play-button {
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+}
+
+.play-button:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
